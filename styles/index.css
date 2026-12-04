@@ -190,7 +190,7 @@ figure img {
 @media (min-width: 1024px) {
     /* Desktop Grid: 5 Columns (1fr * 5) */
     section {
-        grid-template-columns: repeat(5, 1fr);
+        grid-template-columns: repeat(6, 1fr);
         gap: 2.5rem;
     }
 
@@ -198,8 +198,8 @@ figure img {
         border-width: 15px;
     }
 
-    figure:nth-child(11){
+    /* figure:nth-child(11){
         grid-column: 3/-1;
         width: 10rem;
-    }
+    } */
 }
