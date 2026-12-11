@@ -1,21 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Home | YSA Web Dev Class</title>
     <link rel="stylesheet" href="styles/index.css">
     <script src="scripts/index.js" defer></script>
 </head>
+
 <body>
     <header>
         <h1>Welcome to YSA Web Dev Class</h1>
-        <button id="nav-btn">&#9776;</button>
+        <button id="nav-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
     </header>
-
     <nav>
         <ul id="nav-menu">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li><a href="project.html">Project</a></li>
@@ -25,12 +26,15 @@
 
     <main>
         <h2>HOME</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fugiat quasi error dolor fuga excepturi dicta ipsum debitis, fugit dolores? Ab aspernatur inventore dignissimos quia doloribus voluptate quasi tempora ex!</p>
-        <img src="images/hero-image.webp" alt="">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fugiat quasi error dolor fuga excepturi dicta
+            ipsum debitis, fugit dolores? Ab aspernatur inventore dignissimos quia doloribus voluptate quasi tempora ex!
+        </p>
+        <img src="https://placehold.co/600x400/271ba5/f0ffff.png?text=Hero+Image" alt="Class hero banner placeholder">
     </main>
 
     <footer>
-
+        <p>&copy; <span id="year">2026</span> YSA Web Dev Class. All rights reserved.</p>
     </footer>
 </body>
+
 </html>
